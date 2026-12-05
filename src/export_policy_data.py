@@ -81,3 +81,14 @@ pl["policy"] = ["Discount brands vs majors", "Monthly cheapest-station list", "R
                 "Cheapest weekday", "Price-cycle timing rule"]
 pl["verdict"] = ["Saves money", "Overlaps with brand saving", "Saves money", "Small", "Costs money"]
 pl.to_csv(out / "policy_levers_v2.csv", index=False)
+
+# Regional towns: diesel price vs the Sydney average on the same day (towns with 6+ stations)
+dl = full[full.fuel == "DL"]
+syd_day = dl[dl.region == "Greater Sydney"].groupby("date").price.mean().rename("syd")
+reg = dl[dl.region == "Regional NSW"].join(syd_day, on="date")
+reg["prem"] = reg.price - reg.syd
+towns = reg.groupby("suburb").agg(premium=("prem", "mean"), stations=("station_id", "nunique"), days=("date", "nunique")).reset_index()
+towns = towns[(towns.stations >= 6) & (towns.days >= 300)].rename(columns={"suburb": "town"})
+towns["vs_sydney"] = towns.premium.map(lambda x: "Cheaper than Sydney" if x <= 0 else "Dearer than Sydney")
+towns.round(2).to_csv(out / "regional_towns.csv", index=False)
+print(towns.sort_values("premium").round(1).to_string())
