@@ -1,0 +1,72 @@
+fuel,region,brand,brand_group,premium,stations,station_days
+Diesel,Greater Sydney,Independent,Independent / discount,-4.1,15,3411
+Diesel,Greater Sydney,Metro Fuel,Independent / discount,-4.08,22,3905
+Diesel,Greater Sydney,Speedway,Independent / discount,-3.39,32,8095
+Diesel,Greater Sydney,United,Independent / discount,-1.22,10,2822
+Diesel,Greater Sydney,Shell,Major / convenience chain,1.15,17,3920
+Diesel,Greater Sydney,Ampol Foodary,Major / convenience chain,2.03,14,4466
+Diesel,Greater Sydney,BP,Major / convenience chain,3.0,21,6459
+Diesel,Greater Sydney,Reddy Express,Major / convenience chain,4.67,34,6172
+Diesel,Greater Sydney,Coles Express,Major / convenience chain,5.6,10,1128
+Diesel,Regional NSW,Pearl Energy,Independent / discount,-4.46,21,2790
+Diesel,Regional NSW,Metro Fuel,Independent / discount,-4.38,43,8920
+Diesel,Regional NSW,Mobil,Major / convenience chain,-2.97,26,5039
+Diesel,Regional NSW,United,Independent / discount,-1.78,33,9604
+Diesel,Regional NSW,ASTRON,Independent / discount,-1.52,14,3444
+Diesel,Regional NSW,Lowes,Independent / discount,-0.71,15,4075
+Diesel,Regional NSW,Independent,Independent / discount,-0.02,177,37511
+Diesel,Regional NSW,Liberty,Independent / discount,0.06,45,11413
+Diesel,Regional NSW,BP,Major / convenience chain,0.23,69,19113
+Diesel,Regional NSW,Shell,Major / convenience chain,0.38,49,12086
+Diesel,Regional NSW,Ampol,Major / convenience chain,0.54,67,17654
+Diesel,Regional NSW,Caltex,Major / convenience chain,0.54,22,4578
+Diesel,Regional NSW,Ampol Foodary,Major / convenience chain,1.39,17,5606
+Diesel,Regional NSW,Reddy Express,Major / convenience chain,2.42,84,16581
+Diesel,Regional NSW,IOR Group,Independent / discount,3.8,23,5812
+Diesel,Regional NSW,Coles Express,Major / convenience chain,4.67,18,1935
+Diesel,Newcastle,Pearl Energy,Independent / discount,-6.73,10,946
+Diesel,Newcastle,United,Independent / discount,-1.29,6,1588
+Diesel,Newcastle,Ampol,Major / convenience chain,-0.13,5,1496
+Diesel,Newcastle,Independent,Independent / discount,0.46,9,1990
+Diesel,Newcastle,Reddy Express,Major / convenience chain,3.64,15,2424
+Petrol U91,Greater Sydney,Independent,Independent / discount,-4.75,35,10572
+Petrol U91,Greater Sydney,Speedway,Independent / discount,-4.35,44,14707
+Petrol U91,Greater Sydney,Metro Fuel,Independent / discount,-3.39,101,27863
+Petrol U91,Greater Sydney,United,Independent / discount,-2.94,14,4236
+Petrol U91,Greater Sydney,Budget,Independent / discount,-2.14,23,6928
+Petrol U91,Greater Sydney,Ampol,Major / convenience chain,-0.89,12,3566
+Petrol U91,Greater Sydney,Shell,Major / convenience chain,0.1,37,10857
+Petrol U91,Greater Sydney,Reddy Express,Major / convenience chain,1.64,54,13545
+Petrol U91,Greater Sydney,Coles Express,Major / convenience chain,1.75,10,1257
+Petrol U91,Greater Sydney,Ampol Foodary,Major / convenience chain,2.33,70,22959
+Petrol U91,Greater Sydney,7-Eleven,Major / convenience chain,2.62,117,40166
+Petrol U91,Greater Sydney,BP,Major / convenience chain,2.69,70,22707
+Petrol U91,Greater Sydney,EG Ampol,Major / convenience chain,2.8,57,19488
+Petrol U91,Regional NSW,Pearl Energy,Independent / discount,-4.07,31,8291
+Petrol U91,Regional NSW,Metro Fuel,Independent / discount,-3.09,83,21670
+Petrol U91,Regional NSW,Mobil,Major / convenience chain,-2.67,60,16292
+Petrol U91,Regional NSW,United,Independent / discount,-2.3,35,10496
+Petrol U91,Regional NSW,Coles Express,Major / convenience chain,-1.27,29,2799
+Petrol U91,Regional NSW,ASTRON,Independent / discount,-0.37,14,3199
+Petrol U91,Regional NSW,Liberty,Independent / discount,-0.2,47,12635
+Petrol U91,Regional NSW,Reddy Express,Major / convenience chain,-0.06,96,19657
+Petrol U91,Regional NSW,Shell,Major / convenience chain,0.54,58,15200
+Petrol U91,Regional NSW,EG Ampol,Major / convenience chain,0.61,60,18822
+Petrol U91,Regional NSW,Ampol Foodary,Major / convenience chain,0.64,65,20761
+Petrol U91,Regional NSW,7-Eleven,Major / convenience chain,0.73,42,13928
+Petrol U91,Regional NSW,Independent,Independent / discount,1.03,164,36808
+Petrol U91,Regional NSW,Lowes,Independent / discount,1.37,11,2824
+Petrol U91,Regional NSW,Ampol,Major / convenience chain,1.56,63,16458
+Petrol U91,Regional NSW,BP,Major / convenience chain,1.79,100,27929
+Petrol U91,Regional NSW,Caltex,Major / convenience chain,2.33,32,7907
+Petrol U91,Newcastle,Pearl Energy,Independent / discount,-4.56,11,2916
+Petrol U91,Newcastle,Metro Fuel,Independent / discount,-2.58,13,3794
+Petrol U91,Newcastle,United,Independent / discount,-1.62,5,1634
+Petrol U91,Newcastle,Independent,Independent / discount,-0.59,10,2601
+Petrol U91,Newcastle,Reddy Express,Major / convenience chain,1.41,10,2340
+Petrol U91,Newcastle,Ampol Foodary,Major / convenience chain,1.49,10,3147
+Petrol U91,Newcastle,EG Ampol,Major / convenience chain,1.69,6,2027
+Petrol U91,Newcastle,7-Eleven,Major / convenience chain,1.74,17,5613
+Petrol U91,Newcastle,BP,Major / convenience chain,2.05,9,2864
+Petrol U91,Newcastle,Shell,Major / convenience chain,2.41,5,1285
+Petrol U91,Newcastle,Ampol,Major / convenience chain,3.93,5,1364

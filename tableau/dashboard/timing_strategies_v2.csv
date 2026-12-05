@@ -1,0 +1,7 @@
+fuel,strategy,order,kind,cents_per_litre
+Petrol U91,Perfect hindsight (ceiling),3,Benchmark,3.97
+Petrol U91,Cheapest weekday,1,Rule,0.33
+Petrol U91,3-week-low rule,2,Rule,-1.04
+Diesel,Perfect hindsight (ceiling),3,Benchmark,3.64
+Diesel,Cheapest weekday,1,Rule,0.29
+Diesel,3-week-low rule,2,Rule,-1.02

@@ -1,0 +1,6 @@
+policy,order,cpl_metro,cpl_regional,apply_major,apply_fill,verdict
+Discount brands vs majors,1,6.09,1.39,1,0,Saves money
+Monthly cheapest-station list,2,4.66,0.0,0,0,Overlaps with brand saving
+Regional litres bought in Sydney,3,0.0,6.15,0,1,Saves money
+Cheapest weekday,4,0.29,0.0,0,0,Small
+Price-cycle timing rule,5,-1.02,0.0,0,0,Costs money
