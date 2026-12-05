@@ -4,6 +4,7 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
+import numpy as np
 import pandas as pd
 
 sys.path.insert(0, "src")
@@ -24,31 +25,45 @@ def title(ax, t, sub=None):
         ax.text(0, 1.02, sub, transform=ax.transAxes, color=TEXT2, fontsize=9)
 
 
-def levers(p, q):
-    s = A.market_series(p)
+def lever_values(p, fuel):
+    q = A.within_postcode(p, fuel=fuel)
+    s = A.market_series(p, fuel)
     bt = A.timing_rule_backtest(s)
-    lmc = A.last_month_cheapest(q)
     grp = q.groupby("brand_group").rel_pc.mean()
     wd = A.weekday_effect(s)
-    rows = [
-        ("Discount brand instead of a major,\nsame postcode", grp.iloc[1] - grp.iloc[0]),
-        ("Go to last month's cheapest\nstation in your postcode", -lmc.next_month),
-        ("Cheapest day of the week\n(perfect hindsight)", A.hindsight_best_day(s)),
-        ("Cheapest weekday on average", wd.max() - wd.min()),
-        ("'Buy near the 3-week low'\ntiming rule vs every 7 days", bt["fixed"] - bt["low-price"]),
-    ]
-    df = pd.DataFrame(rows, columns=["lever", "c"])
-    fig, ax = plt.subplots(figsize=(8, 4))
-    colors = [BLUE, BLUE, GREY, GREY, GREY]
-    ax.barh(df.lever[::-1], df.c[::-1], color=colors[::-1], height=0.6)
-    for y, v in enumerate(df.c[::-1]):
-        ax.text(v + (0.15 if v >= 0 else -0.15), y, f"{v:+.1f}c", va="center",
-                ha="left" if v >= 0 else "right", color=TEXT, fontsize=9)
+    return [grp["Major / convenience chain"] - grp["Independent / discount"],
+            -A.last_month_cheapest(q).next_month,
+            A.hindsight_best_day(s),
+            wd.max() - wd.min(),
+            bt["fixed"] - bt["low-price"]]
+
+
+def levers(p, q):
+    labels = ["Discount brand instead of a major,\nsame postcode",
+              "Preferred station = last month's\ncheapest in the postcode",
+              "Cheapest day of the week\n(perfect hindsight)",
+              "Cheapest weekday on average",
+              "'Buy near the 3-week low'\ntiming rule vs every 7 days"]
+    df = pd.DataFrame({"lever": labels, "Petrol (U91)": lever_values(p, "U91"),
+                       "Diesel": lever_values(p, "DL")})
+    fig, ax = plt.subplots(figsize=(8.5, 4.6))
+    y = np.arange(len(df))[::-1]
+    h = 0.36
+    for k, (col, c) in enumerate([("Petrol (U91)", BLUE), ("Diesel", DARK)]):
+        ax.barh(y + (h / 2 if k == 0 else -h / 2), df[col], height=h, color=c, label=col)
+        for yy, v in zip(y + (h / 2 if k == 0 else -h / 2), df[col]):
+            ax.text(v + (0.12 if v >= 0 else -0.12), yy, f"{v:+.1f}c", va="center",
+                    ha="left" if v >= 0 else "right", color=TEXT, fontsize=8.5)
+    ax.axhspan(2.5, 4.6, color="#f2f7fd", lw=0, zorder=0)
+    ax.text(7.4, 4.45, "station choice", ha="right", color=DARK, fontsize=8.5)
+    ax.text(7.4, 2.3, "timing", ha="right", color=TEXT2, fontsize=8.5)
+    ax.set_yticks(y); ax.set_yticklabels(df.lever)
     ax.axvline(0, color=TEXT2, lw=0.8)
-    ax.set_xlabel("Cents per litre saved (Greater Sydney, U91, Dec 2025 - Nov 2026)")
+    ax.set_xlabel("Cents per litre saved (Greater Sydney, Dec 2025 - Nov 2026)")
     ax.set_xlim(-2.5, 7.5)
-    title(ax, "Where you fill saves more than when you fill",
-          "Blue = station choice, grey = timing")
+    ax.legend(frameon=False, loc="lower right")
+    title(ax, "Where the fleet fills saves more than when it fills",
+          "Same pattern for petrol and diesel")
     fig.tight_layout()
     fig.savefig(OUT / "savings_by_lever.png")
     return df

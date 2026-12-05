@@ -1,76 +1,75 @@
-# Where you fill matters more than when: NSW petrol prices, 2026
+# Where should a fleet buy fuel? NSW pump prices, 2026
 
-**Question:** a Sydney driver or small-fleet manager wants to cut fuel costs. Popular advice says to time fill-ups to the petrol price cycle or to a "cheap day". Is that the best lever, or does the choice of station matter more?
+**Business question:** a Sydney delivery company runs about 180 diesel vans and buys roughly 500,000 litres of fuel a year. Its operations team has to set the fleet's refuelling policy: which brands drivers should use on the fuel card, whether drivers should time fill-ups to the price cycle, and how vehicles on regional routes should refuel. Which of these levers actually lowers the fuel bill, and by how much?
 
-**Data:** every price change reported to NSW FuelCheck over 12 months (Dec 2025 – Nov 2026): 1.38 million price changes from 2,693 stations, turned into a daily price for each station and fuel.
+**Data:** every price change reported to NSW FuelCheck over 12 months (Dec 2025 – Nov 2026): 1.38 million price changes from 2,693 stations, turned into a daily price for each station and fuel. Petrol (U91) and diesel are analysed separately.
 
 ![Savings by lever](images/savings_by_lever.png)
 
 ## Results at a glance
 
-| Lever (Greater Sydney, U91) | Saving per litre | Per year, 50 L/week driver | Per year, 100,000 L fleet |
+| Lever (Greater Sydney) | Diesel | Petrol (U91) | Value for a 500,000 L diesel fleet |
 |---|---|---|---|
-| Discount brand instead of a major, **same postcode, same day** | **6.0c** | $156 | $6,000 |
-| Last month's cheapest station in your postcode, measured the next month | **4.2c** | $110 | $4,200 |
-| Best day of each week, with perfect hindsight | 4.0c | ceiling only | ceiling only |
-| A practical "buy near the 3-week low" timing rule | **−1.0c** (worse than filling every 7 days) | | |
-| Cheapest weekday on average | under 0.4c | | |
+| Discount brand instead of a major, **same postcode, same day** | **6.1c/L** | 6.0c/L | **≈ $30,000 a year** |
+| Monthly preferred-station list (last month's cheapest in each postcode), tested on the next month | **4.7c/L** | 4.2c/L | **≈ $23,000 a year** |
+| Best day of each week, with perfect hindsight | 3.6c/L | 4.0c/L | ceiling only, not achievable |
+| A practical "buy near the 3-week low" timing rule | **−1.0c/L** | −1.0c/L | costs money |
+| Cheapest weekday on average | 0.3c/L | 0.3c/L | negligible |
 
-Annual figures are illustrations at the stated volumes, not forecasts.
+Fleet size and volume are illustrative assumptions (180 vans × 25,000 km × 11 L/100 km). Savings are at the pump, before any fuel-card discounts.
 
 ## What the data shows
 
-**1. Discount brands undercut their neighbours almost every day.**
-Comparing each station only with others in the same postcode on the same day, independents and discount chains (Speedway, Metro, United, Budget) priced 2–5c below the local average and the large convenience chains (7-Eleven, BP, EG Ampol, Ampol Foodary) 2–3c above. Metro, Speedway and independent sites were at or below their local average on 81–84% of days.
-*So what:* brand is a reliable signal of local price, even before looking at an app.
+**1. Brand choice is the biggest controllable saving.**
+Each station was compared only with others in the same postcode on the same day, so location does not distort the result. Independents and discount chains (Metro, Speedway, United, Budget) priced 1–5c below the local average. The large convenience chains (7-Eleven, BP, EG Ampol, Ampol Foodary, Reddy Express, Coles Express) priced 2–6c above it. The gap between the two groups was about 6c/L for both petrol and diesel.
+*So what:* the fuel card's accepted network decides most of the fleet's controllable fuel cost.
 
 ![Brand premium](images/brand_premium.png)
 
-**2. The ranking is stable enough to build a buying policy on.**
-Brand order barely changed between the first and second half of the year (rank correlation 0.92). In an out-of-sample test, the station that was cheapest in its postcode one month was still 4.2c below the postcode average the following month (1,173 postcode-months).
-*So what:* a fleet can set a preferred-station list once a month instead of checking prices before every fill.
+**2. The ranking is stable enough to write into policy.**
+Brand order barely changed between the first and second half of the year (rank correlation 0.90 for diesel, 0.92 for petrol). In an out-of-sample test, the station that was cheapest in its postcode one month was still 4.7c/L below the local average the next month for diesel.
+*So what:* operations can publish a preferred-station list per depot once a month. Drivers do not need to check prices before every fill.
 
-**3. In 2026, timing was a weak lever.**
-Sydney showed the classic cycle from December to February (swings of about 28c, troughs 11 Jan and 11 Feb). In March every region and every fuel jumped together, and for the rest of the year prices moved mainly with the wider market. Even with perfect hindsight, the best day in a week was only 4.0c below that week's average. A realistic rule that fills early when prices are near their 3-week low paid 1.0c *more* than simply filling every 7 days, and none of the nine window/threshold settings tested did better. No weekday was reliably cheaper.
+**3. Asking drivers to time fill-ups does not pay.**
+Sydney showed the classic price cycle from December to February (swings of about 28c). In March every region and every fuel jumped together, and for the rest of the year prices moved mainly with the wider market. Even with perfect hindsight, the best day in a week was at most 4c below that week's average. A realistic rule that fills early when prices are near their 3-week low paid 1.0c/L *more* than filling every 7 days. That held for both fuels and all nine settings tested. No weekday was reliably cheaper.
+*So what:* timing rules cost driver time and add complexity without saving money.
 
 ![Price path](images/price_path.png)
 
-**4. The one timing signal worth using: a restoration by the big chains.**
-In the clearest restoration (January), EG Ampol, 7-Eleven and Shell raised prices 2–4 days before the median station, while Budget, independents, Metro and Speedway followed 2–4 days after.
-*So what:* when the majors jump, nearby discounters are usually still at the old price for a few days. This is one clear episode, so treat it as a useful pattern rather than a rule.
+**4. Price level is the biggest risk, and buying policy cannot control it.**
+The monthly average for Sydney diesel went from 175c in February to 283c in April. For a 500,000 L fleet, that is the difference between an annualised fuel bill of about $0.9 million and $1.4 million. The largest station-choice saving ($30,000) is about 6% of that swing.
+*So what:* buying policy trims the bill, but cost protection has to come from pricing. That means a fuel levy in customer contracts that moves with a published price index.
 
-![January restoration](images/restoration_jan2026.png)
-
-**5. Regional NSW gets price cuts later and smaller.**
-The regional premium over Sydney was widest when prices fell (April 10.3c, June 11.8c, November 12.0c) and smallest when they jumped (March −1.2c). From mid-October to the end of November, Sydney fell 49c and regional NSW 38c, and regional prices took 4–7 days longer to fall halfway.
-*So what:* during a falling market, fleets with routes through Sydney, Newcastle or Wollongong should fill there rather than in regional towns.
+**5. Regional routes get price cuts later and smaller.**
+The regional NSW premium over Sydney was widest in months when prices fell (diesel: June 12.4c; petrol: November 12.0c). It was smallest when prices jumped (diesel: March–April, 1–3c). From mid-October to the end of November, Sydney petrol fell 49c and regional NSW only 38c, and regional prices took 4–7 days longer to fall halfway.
+*So what:* in a falling market, vehicles on regional routes should fill before leaving the metro areas.
 
 ![Regional pass-through](images/regional_pass_through.png)
 
-**6. E10 is not the bargain it looks.**
-E10 was only 2.2c (1.1%) cheaper than U91 at the same station on the same day. The [NSW Government](https://www.nsw.gov.au/topics/e10-fuel/facts) says E10 raises fuel use by roughly 3%, so for a car that can use either, E10 costs about 2% more per kilometre.
+**6. For petrol vehicles, E10 is not the bargain it looks.**
+E10 was only 2.2c (1.1%) cheaper than U91 at the same station on the same day. The [NSW Government](https://www.nsw.gov.au/topics/e10-fuel/facts) says E10 raises fuel use by roughly 3%. That makes E10 about 2% more expensive per kilometre for vehicles that can use either.
 
-## Recommendations
+## Recommendations for the operations team
 
-**For a driver:** pick the cheapest discount station on your usual route and default to it; switch only when the majors have just restored and the discounter hasn't yet. Don't plan around a "cheap day".
-
-**For a Sydney fleet manager:**
-1. Set a monthly preferred-station list per depot postcode from the previous month's prices (about 4c/L saving in the test).
-2. Steer fuel cards towards discount brands where the network allows; check the card's own discounts against the 6c/L gap before switching.
-3. During falling markets, schedule regional vehicles to fill in the metro areas.
+1. **Set the fuel-card network around discount brands.** Before switching cards, compare any card discount with the 6c/L brand gap.
+2. **Publish a monthly preferred-station list for each depot,** built from the previous month's FuelCheck prices. In testing this held about 4.7c/L on diesel, roughly $23,000 a year for this fleet.
+3. **Drop fill-up timing instructions.** Let drivers refuel when convenient at a preferred station.
+4. **Regional routes: fill in the metro area during falling markets.**
+5. **Protect the margin with a fuel levy.** Index customer pricing to a published fuel price, because swings in price level are about 18 times larger than the best buying saving.
+6. **Petrol vehicles: specify U91 rather than E10,** unless the fleet's own fuel-economy data shows a smaller consumption penalty.
 
 ## Key decisions and trade-offs
 
-- **Same postcode, same day comparison.** A raw brand average mixes brand with location (highway sites are dearer). Comparing within postcode removes most of that, at the cost of dropping postcodes with fewer than 3 stations (700 of 970 Sydney stations kept).
+- **Same postcode, same day comparison.** A raw brand average mixes brand with location, because highway sites are dearer. Comparing within a postcode removes most of that effect. The cost is that postcodes with fewer than 3 stations are dropped, leaving 700 of 970 Sydney petrol stations.
 - **Event log to daily price.** FuelCheck only records changes. A price is carried forward for at most 21 days, so stations that stop reporting drop out instead of being counted at an old price.
-- **Testing a rule, not just describing patterns.** Hindsight numbers flatter timing. The backtest buys the same litres under each rule so the comparison is fair, and the station rule is checked on the *following* month.
+- **Testing a rule, not just describing a pattern.** Hindsight numbers flatter timing. The backtest buys the same litres under each rule so the comparison is fair, and the station rule is checked on the *following* month.
 
 ## Limitations and next steps
 
-- No wholesale (terminal gate) prices in this dataset, so regional pass-through uses Sydney as the benchmark. Adding AIP terminal gate prices would measure true retail margins.
-- Station convenience, queues and fuel-card discounts are not in the data; the savings are pump-price only.
+- No wholesale (terminal gate) prices in this dataset, so regional pass-through uses Sydney as the benchmark. Adding AIP terminal gate prices would measure retail margins directly.
+- Fuel-card discounts, detours and driver time are not in the data; savings are pump-price only. A real rollout would net these off against the gap.
 - Region boundaries are approximated from postcodes.
-- One year, with an unusual March spike. The timing finding may differ in a calmer year with regular cycles.
+- One year, with an unusual March spike. Timing may be worth more in a calmer year with regular cycles.
 
 ## How it's built
 
@@ -84,12 +83,12 @@ FuelCheck monthly files (xlsx/csv) ──► src/load_fuelcheck.py ──► pri
 |---|---|
 | `notebooks/01_data_preparation.ipynb` | Combining 12 files, quality checks, event log to daily panel |
 | `notebooks/02_price_cycles_and_timing.ipynb` | Cycle detection, weekday test, timing-rule backtest, restoration leaders |
-| `notebooks/03_station_choice_and_brands.ipynb` | Within-postcode brand premium, stability, out-of-sample station rule, E10 |
+| `notebooks/03_station_choice_and_brands.ipynb` | Within-postcode brand premium, stability, out-of-sample station rule, diesel, E10, fleet value |
 | `notebooks/04_regional_pass_through.ipynb` | Regional vs Sydney gap in rising and falling markets |
 | `sql/brand_premium.sql`, `sql/regional_gap.sql` | The core comparisons in DuckDB SQL, runnable on the parquet panel |
 | `src/` | Loading, daily panel and analysis functions |
 | `tableau/` | Tableau-ready extracts and dashboard spec |
-| `scripts/make_charts.py` | Rebuilds the charts in `images/` |
+| `scripts/make_charts.py` | Rebuilds the charts in `images/` (matplotlib) |
 
 ## Run it
 
@@ -105,4 +104,4 @@ python src/export_tableau.py
 Data: [NSW FuelCheck price history](https://data.nsw.gov.au/data/dataset/fuel-check), NSW Government. Raw files are not stored in this repository.
 
 ---
-*Independent project (2026) using public NSW Government data.*
+*Independent project (2026) using public NSW Government data. The fleet is an illustrative scenario.*
