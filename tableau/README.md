@@ -1,12 +1,13 @@
 # Tableau dashboard: build spec
 
-Three small extracts in this folder feed the dashboard. They are produced by `python src/export_tableau.py`.
+Four small extracts in this folder feed the dashboard. They are produced by `python src/export_tableau.py`.
 
 | File | Grain | Key fields |
 |---|---|---|
 | `daily_region_prices.csv` | day × region × fuel | `date`, `region`, `fuel`, `avg_price`, `stations` |
-| `station_u91_summary.csv` | one row per station (≥ 60 days in a postcode with ≥ 3 stations) | `station`, `brand`, `brand_group`, `suburb`, `postcode`, `region`, `avg_u91`, `premium_vs_postcode`, `pct_days_below_postcode_avg` |
-| `brand_premium_sydney.csv` | brand (Greater Sydney, ≥ 10 sites) | `brand`, `brand_group`, `premium`, `stations` |
+| `station_summary.csv` | station × fuel (U91, diesel), ≥ 60 days in a postcode with ≥ 3 stations | `fuel`, `station`, `brand`, `brand_group`, `suburb`, `postcode`, `region`, `avg_price`, `premium_vs_postcode`, `pct_days_below_postcode_avg` |
+| `brand_premium_sydney.csv` | fuel × brand (Greater Sydney, ≥ 10 sites) | `fuel`, `brand`, `brand_group`, `premium`, `stations` |
+| `savings_levers.csv` | lever × fuel | `lever`, `fuel`, `cents_per_litre`, `lever_type` |
 
 ## Layout (one dashboard, 1200 × 800)
 
@@ -24,7 +25,7 @@ Three small extracts in this folder feed the dashboard. They are produced by `py
 - Horizontal bars sorted ascending by `premium`; colour by `brand_group` (independent blue, major grey); zero line.
 - Tooltip: brand, premium, number of stations.
 
-**Bottom: station map** (`station_u91_summary`)
+**Bottom: station map** (`station_summary`)
 - Set `postcode` geographic role to *ZIP Code/Postcode* (Australia). Plot `AVG(premium_vs_postcode)` by postcode, or use symbols per station sized by `days`.
 - Diverging colour centred at 0: blue = cheaper than neighbours, orange = dearer, grey midpoint.
 - Filters: `region`, `brand_group`, `brand`.

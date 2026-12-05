@@ -1,14 +1,23 @@
-brand,brand_group,premium,stations,station_days
-Independent,Independent / discount,-4.75,35,10572
-Speedway,Independent / discount,-4.35,44,14707
-Metro Fuel,Independent / discount,-3.39,101,27863
-United,Independent / discount,-2.94,14,4236
-Budget,Independent / discount,-2.14,23,6928
-Ampol,Major / convenience chain,-0.89,12,3566
-Shell,Major / convenience chain,0.1,37,10857
-Reddy Express,Major / convenience chain,1.64,54,13545
-Coles Express,Major / convenience chain,1.75,10,1257
-Ampol Foodary,Major / convenience chain,2.33,70,22959
-7-Eleven,Major / convenience chain,2.62,117,40166
-BP,Major / convenience chain,2.69,70,22707
-EG Ampol,Major / convenience chain,2.8,57,19488
+fuel,brand,brand_group,premium,stations,station_days
+U91,Independent,Independent / discount,-4.75,35,10572
+U91,Speedway,Independent / discount,-4.35,44,14707
+U91,Metro Fuel,Independent / discount,-3.39,101,27863
+U91,United,Independent / discount,-2.94,14,4236
+U91,Budget,Independent / discount,-2.14,23,6928
+U91,Ampol,Major / convenience chain,-0.89,12,3566
+U91,Shell,Major / convenience chain,0.1,37,10857
+U91,Reddy Express,Major / convenience chain,1.64,54,13545
+U91,Coles Express,Major / convenience chain,1.75,10,1257
+U91,Ampol Foodary,Major / convenience chain,2.33,70,22959
+U91,7-Eleven,Major / convenience chain,2.62,117,40166
+U91,BP,Major / convenience chain,2.69,70,22707
+U91,EG Ampol,Major / convenience chain,2.8,57,19488
+DL,Independent,Independent / discount,-4.1,15,3411
+DL,Metro Fuel,Independent / discount,-4.08,22,3905
+DL,Speedway,Independent / discount,-3.39,32,8095
+DL,United,Independent / discount,-1.22,10,2822
+DL,Shell,Major / convenience chain,1.15,17,3920
+DL,Ampol Foodary,Major / convenience chain,2.03,14,4466
+DL,BP,Major / convenience chain,3.0,21,6459
+DL,Reddy Express,Major / convenience chain,4.67,34,6172
+DL,Coles Express,Major / convenience chain,5.6,10,1128

@@ -1,0 +1,11 @@
+lever,fuel,cents_per_litre,lever_type
+1 Discount brand vs major (same postcode),Petrol (U91),6.02,Station choice
+2 Monthly preferred-station list,Petrol (U91),4.22,Station choice
+3 Best day of week (hindsight),Petrol (U91),3.97,Timing
+4 Cheapest weekday on average,Petrol (U91),0.33,Timing
+5 Timing rule vs every 7 days,Petrol (U91),-1.04,Timing
+1 Discount brand vs major (same postcode),Diesel,6.09,Station choice
+2 Monthly preferred-station list,Diesel,4.66,Station choice
+3 Best day of week (hindsight),Diesel,3.64,Timing
+4 Cheapest weekday on average,Diesel,0.29,Timing
+5 Timing rule vs every 7 days,Diesel,-1.02,Timing
