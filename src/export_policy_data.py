@@ -50,3 +50,34 @@ calm = daily[(daily.region == "Greater Sydney") & (daily.date < "2026-03-01")]
 calm.to_csv(out / "cycle_window.csv", index=False)
 print(pd.read_csv(out / "policy_levers.csv")); print(hikes.pivot(index="month", columns="fuel", values="hike"))
 print(calm.groupby("fuel").avg_price.agg(["min", "max", "std"]).round(1))
+
+# Monthly monitor (Overview tiles): Sydney diesel price, brand gap, regional premium, fleet bill
+sys.path.insert(0, "src")
+import analysis as A  # noqa: E402
+full = A.load_panel()
+q = A.within_postcode(full, fuel="DL", region="Greater Sydney")
+q["month"] = q.date.dt.to_period("M").dt.to_timestamp()
+gm = q.groupby(["month", "brand_group"]).rel_pc.mean().unstack()
+gm = (gm["Major / convenience chain"] - gm["Independent / discount"]).rename("brand_gap")
+bill = pd.read_csv(out / "fleet_monthly_bill.csv", parse_dates=["month"]).set_index("month")
+regm = monthly[monthly.fuel == "Diesel"].assign(month=lambda x: pd.to_datetime(x.month)).set_index("month").regional_premium
+mon = pd.concat([bill.diesel_price.rename("sydney_diesel"), gm, regm, bill.bill_k], axis=1).reset_index().rename(columns={"index": "month"})
+mon.round(2).to_csv(out / "monthly_monitor.csv", index=False)
+print(mon.round(2))
+
+# Diesel daily prices with a month column (lets a click on a month filter the daily line)
+dd = daily[(daily.fuel == "Diesel") & daily.region.isin(["Greater Sydney", "Regional NSW"])].copy()
+dd["month"] = dd.date.dt.to_period("M").dt.to_timestamp()
+dd.to_csv(out / "daily_diesel.csv", index=False)
+
+# Timing strategies with the hindsight benchmark labelled as a ceiling
+ts = pd.read_csv(out / "timing_strategies.csv")
+ts["strategy"] = ts.strategy.replace({"Perfect hindsight": "Perfect hindsight (ceiling)"})
+ts.to_csv(out / "timing_strategies_v2.csv", index=False)
+
+# Scorecard with neutral labels (monitoring view)
+pl = pd.read_csv(out / "policy_levers.csv")
+pl["policy"] = ["Discount brands vs majors", "Monthly cheapest-station list", "Regional litres bought in Sydney",
+                "Cheapest weekday", "Price-cycle timing rule"]
+pl["verdict"] = ["Saves money", "Overlaps with brand saving", "Saves money", "Small", "Costs money"]
+pl.to_csv(out / "policy_levers_v2.csv", index=False)
