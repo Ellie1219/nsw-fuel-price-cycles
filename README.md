@@ -12,7 +12,7 @@
 |---|---|---|---|
 | Discount brand instead of a major, **same postcode, same day** | **6.1c/L** | 6.0c/L | **≈ $30,000 a year** |
 | Monthly preferred-station list (last month's cheapest in each postcode), tested on the next month | **4.7c/L** | 4.2c/L | **≈ $23,000 a year** |
-| Best day of each week, with perfect hindsight | 3.6c/L | 4.0c/L | ceiling only, not achievable |
+| Best day of each week (in hindsight) | 3.6c/L | 4.0c/L | ceiling only, not achievable |
 | A practical "buy near the 3-week low" timing rule | **−1.0c/L** | −1.0c/L | costs money |
 | Cheapest weekday on average | 0.3c/L | 0.3c/L | negligible |
 
@@ -54,7 +54,7 @@ Brand order barely changed between the first and second half of the year (rank c
 *So what:* operations can publish a preferred-station list per depot once a month. Drivers do not need to check prices before every fill.
 
 **3. Asking drivers to time fill-ups does not pay.**
-Sydney petrol showed the classic price cycle from December to February (swings of about 28c). Diesel did not. Over the same weeks the Sydney diesel average stayed within a 13c range (petrol: 44c). Across the calm months (those when the diesel average moved less than 10c), only 0.5% of diesel station-days had an overnight rise of 5c or more, against 2.4% for U91. In March every region and every fuel jumped together, and for the rest of the year prices moved mainly with the wider market. Even with perfect hindsight, the best day in a week was at most 4c below that week's average. A realistic rule that fills early when prices are near their 3-week low paid 1.0c/L *more* than filling every 7 days. That held for both fuels and all nine settings tested. No weekday was reliably cheaper.
+Sydney petrol showed the classic price cycle from December to February (swings of about 28c). Diesel did not. Over the same weeks the Sydney diesel average stayed within a 13c range (petrol: 44c). Across the calm months (those when the diesel average moved less than 10c), only 0.5% of diesel station-days had an overnight rise of 5c or more, against 2.4% for U91. In March every region and every fuel jumped together, and for the rest of the year prices moved mainly with the wider market. Even in hindsight, the best day in a week was at most 4c below that week's average. A realistic rule that fills early when prices are near their 3-week low paid 1.0c/L *more* than filling every 7 days. That held for both fuels and all nine settings tested. No weekday was reliably cheaper.
 *So what:* timing rules cost driver time and add complexity without saving money.
 
 ![Price path](images/price_path.png)
