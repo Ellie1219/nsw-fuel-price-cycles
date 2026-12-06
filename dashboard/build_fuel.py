@@ -183,3 +183,13 @@ open(os.path.join(OUT_DIR, "fleet_fuel_dashboard.twb"), "w").write(xml)
 for d_ in DSS:
     d_.write_hyper(os.path.join(OUT_DIR, d_.filename), os.path.join(OUT_DIR, d_.caption + ".hyper"))
 print("Wrote", os.path.join(OUT_DIR, "fleet_fuel_dashboard.twb"), "and", len(DSS), "extracts")
+
+# Packaged workbook (.twbx) with the data inside, for publishing to Tableau Public.
+import zipfile  # noqa: E402
+packed = xml.replace(f'dbname="{D}/', 'dbname="Data/Extracts/').replace(f'directory="{D}"', 'directory="Data/fuel"')
+with zipfile.ZipFile(os.path.join(OUT_DIR, "fleet_fuel_dashboard.twbx"), "w", zipfile.ZIP_DEFLATED) as z:
+    z.writestr("fleet_fuel_dashboard.twb", packed)
+    for d_ in DSS:
+        z.write(os.path.join(OUT_DIR, d_.caption + ".hyper"), f"Data/Extracts/{d_.caption}.hyper")
+        z.write(os.path.join(OUT_DIR, d_.filename), f"Data/fuel/{d_.filename}")
+print("Wrote", os.path.join(OUT_DIR, "fleet_fuel_dashboard.twbx"), "(packaged, for publishing)")

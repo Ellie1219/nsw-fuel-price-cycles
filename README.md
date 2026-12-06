@@ -22,6 +22,8 @@ The dollar values assume all 500,000 L are bought in Sydney at major brands toda
 
 ## Dashboard
 
+**[Open the dashboard on Tableau Public](https://public.tableau.com/app/profile/ellie1416/viz/fleet_fuel_dashboard/Overview)**
+
 A four-page Tableau dashboard for regular monitoring:
 
 - **Overview:** Sydney and regional diesel prices, estimated saving a year for each lever (with adjustable assumptions), and one summary card for each of the pages below.
@@ -36,8 +38,8 @@ Extracts are in `tableau/dashboard/`.
 The dashboard always covers the latest 12 months, and every headline number and date label is calculated from the data. To update it when NSW publishes a new month:
 
 1. Put the new FuelCheck file (xlsx or csv) in the raw-data folder with the earlier months.
-2. Run `python src/refresh_dashboard.py --raw <raw-data folder> --out <dashboard folder>`. This reloads the files, rebuilds the daily panel, recalculates every table and headline number (`src/dashboard_data.py`), and writes the Tableau workbook and extracts (`dashboard/build_fuel.py`).
-3. Open `fleet_fuel_dashboard.twb` in Tableau Public and republish.
+2. Run `python src/refresh_dashboard.py --raw <raw-data folder> --out <dashboard folder>`. This reloads the files, rebuilds the daily panel, recalculates every table and headline number (`src/dashboard_data.py`), and writes the Tableau workbook and extracts (`dashboard/build_fuel.py`), plus a packaged copy with the data inside (`fleet_fuel_dashboard.twbx`).
+3. Open `fleet_fuel_dashboard.twbx` in Tableau Public and republish it under the same name.
 
 ## What the data shows
 
