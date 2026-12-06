@@ -360,7 +360,7 @@ def run(text, size=10, color="#191919", bold=False):
     return f"<run{b} fontcolor='{color}' fontname={q(FONT)} fontsize='{size}'>{escape(text)}</run>"
 
 
-KEEP_FOR_ACTIONS = set()   # fields that click-to-filter actions match on are kept visible by using them in tooltips
+KEEP_FOR_ACTIONS = {"brand", "month", "fuel", "region"}   # fields that click-to-filter actions match on
 
 
 def mark_used_fields(datasources, sheets):
