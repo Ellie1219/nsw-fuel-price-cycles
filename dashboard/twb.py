@@ -271,7 +271,13 @@ class Sheet:
         return "\n".join(out)
 
 
-def _card_style(bg="#ffffff", border="#e3e6ea", padding=10, margin=6):
+
+# Dashboard colours. A build script can override these (e.g. twb.THEME.update(...)) to give a workbook its own look.
+THEME = dict(header_bg="#0e3d7e", header_title="#ffffff", header_sub="#e3edf9", accent=None,
+             number="#0e3d7e", page_bg="#f3f5f8", card_border="#e3e6ea")
+
+def _card_style(bg="#ffffff", border=None, padding=10, margin=6):
+    border = border or THEME["card_border"]
     return ("<zone-style>"
             f"<format attr='border-color' value={q(border)} /><format attr='border-style' value='solid' /><format attr='border-width' value='1' />"
             f"<format attr='margin' value='{margin}' /><format attr='padding' value='{padding}' />"
@@ -411,25 +417,31 @@ def workbook_multi(datasources, sheets, dashboards, params=(), size=(1200, 900),
     W, H = size
     for db in dashboards:
         out += [f"<dashboard name={q(db['name'])}>",
-                "<style><style-rule element='table'><format attr='background-color' value='#f3f5f8' /></style-rule></style>",
+                "<style><style-rule element='table'><format attr='background-color' value='" + THEME['page_bg'] + "' /></style-rule></style>",
                 f"<size maxheight='{H}' maxwidth='{W}' minheight='{H}' minwidth='{W}' />",
                 "<zones><zone h='100000' id='1' type='layout-basic' w='100000' x='0' y='0'>"]
         zid = 2
         hh = db.get('header_h', 9000)
-        out.append(_text_zone(zid, [run(db['title'], 20, '#ffffff', True), run(db['subtitle'], 12, '#e3edf9', True)], 0, 0, db.get('header_w', 100000), hh,
-                              _card_style(bg='#0e3d7e', border='#0e3d7e', padding=6, margin=0)))
+        stripe = 600 if THEME['accent'] else 0   # thin accent line under the header band
+        out.append(_text_zone(zid, [run(db['title'], 20, THEME['header_title'], True), run(db['subtitle'], 12, THEME['header_sub'], True)],
+                              0, 0, db.get('header_w', 100000), hh - stripe,
+                              _card_style(bg=THEME['header_bg'], border=THEME['header_bg'], padding=6, margin=0)))
         zid += 1
+        if stripe:
+            out.append(_text_zone(zid, [run(' ', 1, THEME['accent'])], 0, hh - stripe, db.get('header_w', 100000), stripe,
+                                  _card_style(bg=THEME['accent'], border=THEME['accent'], padding=0, margin=0)))
+            zid += 1
         for z in db['zones']:
             kind = z[0]
             if kind == 'kpi':
                 _, big, cap, x, y, w, h = z
-                out.append(_text_zone(zid, [run(big, 20, '#0e3d7e', True), run(cap, 9, '#555555')], x, y, w, h, _card_style(padding=6, margin=5)))
+                out.append(_text_zone(zid, [run(big, 20, THEME['number'], True), run(cap, 9, '#555555')], x, y, w, h, _card_style(padding=6, margin=5)))
             elif kind == 'kpi3':
                 _, big, lab, cap, x, y, w, h = z
-                out.append(_text_zone(zid, [run(big, 20, '#0e3d7e', True), run(lab, 10, '#191919', True), run(cap, 9, '#555555')], x, y, w, h, _card_style(padding=6, margin=5)))
+                out.append(_text_zone(zid, [run(big, 20, THEME['number'], True), run(lab, 10, '#191919', True), run(cap, 9, '#555555')], x, y, w, h, _card_style(padding=6, margin=5)))
             elif kind == 'chip':
                 _, big, cap, x, y, w, h = z
-                body = run(cap, 12, '#333333', True) + '<run>Æ&#10;</run>' + run(big, 20, '#0e3d7e', True)
+                body = run(cap, 12, '#333333', True) + '<run>Æ&#10;</run>' + run(big, 20, THEME['number'], True)
                 out.append(f"<zone h='{h}' id='{zid}' type='text' w='{w}' x='{x}' y='{y}'><formatted-text>{body}</formatted-text>{_card_style(padding=4, margin=5)}</zone>")
             elif kind == 'text':
                 _, head, lines, x, y, w, h = z
