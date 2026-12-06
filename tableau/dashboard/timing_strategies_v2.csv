@@ -1,7 +1,7 @@
 fuel,strategy,order,kind,cents_per_litre
-Petrol U91,Best day each week (only known afterwards),3,Benchmark,3.97
+Petrol U91,Best day of each week (in hindsight),3,Benchmark,3.97
 Petrol U91,Fill on the cheapest weekday,1,Rule,0.33
 Petrol U91,Wait for a 3-week price low,2,Rule,-1.04
-Diesel,Best day each week (only known afterwards),3,Benchmark,3.64
+Diesel,Best day of each week (in hindsight),3,Benchmark,3.64
 Diesel,Fill on the cheapest weekday,1,Rule,0.29
 Diesel,Wait for a 3-week price low,2,Rule,-1.02

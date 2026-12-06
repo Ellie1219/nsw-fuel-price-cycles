@@ -74,7 +74,7 @@ dd.to_csv(out / "daily_diesel.csv", index=False)
 ts = pd.read_csv(out / "timing_strategies.csv")
 ts["strategy"] = ts.strategy.replace({"Cheapest weekday": "Fill on the cheapest weekday",
                                        "3-week-low rule": "Wait for a 3-week price low",
-                                       "Perfect hindsight": "Best day each week (only known afterwards)"})
+                                       "Perfect hindsight": "Best day of each week (in hindsight)"})
 ts.to_csv(out / "timing_strategies_v2.csv", index=False)
 
 # Scorecard with neutral labels (monitoring view)
