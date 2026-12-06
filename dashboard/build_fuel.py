@@ -79,7 +79,7 @@ def card(section, big, label):
     return [(section, 10, BLUE, True), (big, 18, NAVY, True), (label, 11, "#333333", True)]
 sheets = [
     Sheet("Overview: price", daily, rows=[agg("avg", "avg_price")], cols=[day("date")], mark="Line", color=dim("region"),
-          axis_range=(150, 310), title="Diesel pump price (c/L): Sydney (blue) vs regional NSW (grey). Click a month below to zoom", **T),
+          axis_range=(150, 310), tooltip=[month("month")], title="Diesel pump price (c/L): Sydney (blue) vs regional NSW (grey). Click a month below to zoom", **T),
     Sheet("Overview: brand card", mm, rows=[agg("sum", "brand_gap")], cols=[month("month")], mark="Bar", mark_color=BLUE,
           label=agg("sum", "brand_gap"), hide_axis_title=True,
           title=card("FUEL CARD BRANDS", f"{c(K['brand_gap_latest'])}¢/L", "Extra cost at major brands vs discount brands, Sydney diesel, by month")),
@@ -99,9 +99,9 @@ sheets = [
           param_filters=[b_r], tooltip_text=[dim("brand"), NL, agg("sum", "premium"), " c/L vs other stations in the same postcode, same day", NL, agg("sum", "stations"), " stations"],
           title="Diesel: brand price vs the same postcode (c/L). Blue = discount brands", **T),
     Sheet("Brands: top stations", st, rows=[dim("station")], cols=[agg("sum", "cents_below")], mark="Bar", color=dim("series"),
-          label=agg("sum", "cents_below"), tooltip=[agg("sum", "pct_days_cheaper"), agg("sum", "days")], filters=[DIESEL],
+          label=agg("sum", "cents_below"), tooltip=[dim("brand"), agg("sum", "pct_days_cheaper"), agg("sum", "days")], filters=[DIESEL],
           sort=(dim("station"), agg("sum", "cents_below"), "DESC"), param_filters=[s_r],
-          tooltip_text=[dim("station"), NL, agg("sum", "cents_below"), " c/L below its postcode average", NL, "Cheaper than its postcode on ", agg("sum", "pct_days_cheaper"), "% of days"],
+          tooltip_text=[dim("station"), " (", dim("brand"), ")", NL, agg("sum", "cents_below"), " c/L below its postcode average", NL, "Cheaper than its postcode on ", agg("sum", "pct_days_cheaper"), "% of days"],
           title="Cheapest stations: c/L below their postcode average", **T),
     Sheet("Brands: stability", hv, rows=[dim("brand")], cols=[agg("sum", "premium")], mark="Circle", color=dim("half"),
           filters=[DIESEL], sort=(dim("brand"), agg("sum", "premium"), "ASC"),
@@ -120,7 +120,7 @@ sheets = [
           title="c/L saved by each timing habit vs filling every 7 days", **T),
     # Regional routes
     Sheet("Regional: daily price", daily, rows=[agg("avg", "avg_price")], cols=[day("date")], mark="Line", color=dim("region"),
-          axis_range=(150, 310), title="Diesel pump price (c/L): Sydney (blue) vs regional NSW (grey)", **T),
+          axis_range=(150, 310), tooltip=[month("month")], title="Diesel pump price (c/L): Sydney (blue) vs regional NSW (grey)", **T),
     Sheet("Regional: premium", mon, rows=[agg("sum", "regional_premium")], cols=[month("month")], mark="Bar", color=dim("market"),
           label=agg("sum", "regional_premium"), filters=[DIESEL], tooltip=[agg("sum", "syd_change")],
           tooltip_text=[month("month"), NL, "Regional diesel was ", agg("sum", "regional_premium"), " c/L above Sydney", NL, "Sydney price change that month: ", agg("sum", "syd_change"), " c/L"],
