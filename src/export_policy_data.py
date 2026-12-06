@@ -72,13 +72,15 @@ dd.to_csv(out / "daily_diesel.csv", index=False)
 
 # Timing strategies with the hindsight benchmark labelled as a ceiling
 ts = pd.read_csv(out / "timing_strategies.csv")
-ts["strategy"] = ts.strategy.replace({"Perfect hindsight": "Perfect hindsight (ceiling)"})
+ts["strategy"] = ts.strategy.replace({"Cheapest weekday": "Fill on the cheapest weekday",
+                                       "3-week-low rule": "Wait for a 3-week price low",
+                                       "Perfect hindsight": "Best day each week (only known afterwards)"})
 ts.to_csv(out / "timing_strategies_v2.csv", index=False)
 
 # Scorecard with neutral labels (monitoring view)
 pl = pd.read_csv(out / "policy_levers.csv")
-pl["policy"] = ["Discount brands vs majors", "Monthly cheapest-station list", "Regional litres bought in Sydney",
-                "Cheapest weekday", "Price-cycle timing rule"]
+pl["policy"] = ["Use discount brands instead of majors", "Use last month's cheapest stations", "Fill up in Sydney before regional trips",
+                "Fill on the cheapest weekday", "Wait for a 3-week price low"]
 pl["verdict"] = ["Saves money", "Overlaps with brand saving", "Saves money", "Small", "Costs money"]
 pl.to_csv(out / "policy_levers_v2.csv", index=False)
 
@@ -92,3 +94,8 @@ towns = towns[(towns.stations >= 6) & (towns.days >= 300)].rename(columns={"subu
 towns["vs_sydney"] = towns.premium.map(lambda x: "Cheaper than Sydney" if x <= 0 else "Dearer than Sydney")
 towns.round(2).to_csv(out / "regional_towns.csv", index=False)
 print(towns.sort_values("premium").round(1).to_string())
+
+# Monthly regional premium with plain-English market labels
+mr = pd.read_csv(out / "monthly_regional.csv")
+mr["market"] = mr.market.map({"Prices falling": "Sydney price fell that month", "Prices rising": "Sydney price rose that month"})
+mr.to_csv(out / "monthly_regional_v2.csv", index=False)

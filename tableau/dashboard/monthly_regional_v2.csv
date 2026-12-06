@@ -1,0 +1,23 @@
+month,fuel,sydney_price,regional_price,regional_premium,syd_change,market
+2026-01-01,Diesel,176.53,184.22,7.69,-6.31,Sydney price fell that month
+2026-01-01,Petrol U91,172.91,173.72,0.81,-14.63,Sydney price fell that month
+2026-02-01,Diesel,175.01,182.13,7.11,-1.52,Sydney price fell that month
+2026-02-01,Petrol U91,168.63,170.92,2.3,-4.28,Sydney price fell that month
+2026-03-01,Diesel,258.1,258.07,-0.03,83.09,Sydney price rose that month
+2026-03-01,Petrol U91,231.66,228.09,-3.58,63.04,Sydney price rose that month
+2026-04-01,Diesel,283.55,286.42,2.87,25.45,Sydney price rose that month
+2026-04-01,Petrol U91,208.12,218.45,10.33,-23.54,Sydney price fell that month
+2026-05-01,Diesel,230.76,239.47,8.71,-52.79,Sydney price fell that month
+2026-05-01,Petrol U91,184.42,188.79,4.37,-23.7,Sydney price fell that month
+2026-06-01,Diesel,190.57,203.0,12.43,-40.19,Sydney price fell that month
+2026-06-01,Petrol U91,162.22,174.11,11.89,-22.2,Sydney price fell that month
+2026-07-01,Diesel,203.39,208.0,4.61,12.82,Sydney price rose that month
+2026-07-01,Petrol U91,173.25,181.07,7.83,11.03,Sydney price rose that month
+2026-08-01,Diesel,243.98,250.36,6.38,40.59,Sydney price rose that month
+2026-08-01,Petrol U91,200.18,206.78,6.6,26.94,Sydney price rose that month
+2026-09-01,Diesel,266.98,271.79,4.81,23.0,Sydney price rose that month
+2026-09-01,Petrol U91,222.5,226.4,3.9,22.31,Sydney price rose that month
+2026-10-01,Diesel,278.63,284.2,5.57,11.66,Sydney price rose that month
+2026-10-01,Petrol U91,238.59,244.61,6.02,16.1,Sydney price rose that month
+2026-11-01,Diesel,264.38,271.85,7.47,-14.25,Sydney price fell that month
+2026-11-01,Petrol U91,215.35,227.88,12.53,-23.24,Sydney price fell that month
