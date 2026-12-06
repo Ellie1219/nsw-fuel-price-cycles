@@ -1,3 +1,4 @@
+import re
 """Small Tableau .twb generator (format matched to a Tableau Public 2025.3 workbook).
 
 One CSV + .hyper extract per datasource, simple worksheets, one styled dashboard
@@ -53,7 +54,9 @@ class DS:
         typ = "quantitative" if role == "measure" else ("ordinal" if dt == "date" else "nominal")
         c = f" caption={q(cap)}" if cap else ""
         f = f" default-format={q(fmt)}" if fmt else ""
-        return f"<column{c} datatype={q(dt)}{f} name={q('[' + n + ']')} role={q(role)} type={q(typ)} />"
+        used = getattr(self, "used", None)
+        h = " hidden='true'" if used is not None and n not in used else ""
+        return f"<column{c} datatype={q(dt)}{f}{h} name={q('[' + n + ']')} role={q(role)} type={q(typ)} />"
 
     def _calc(self, n, cap, formula, dt, fmt):
         f = f" default-format={q(fmt)}" if fmt else ""
@@ -83,7 +86,7 @@ class DS:
                f"<connection class='textscan' directory={q(self.directory)} filename={q(self.filename)} password='' server='' />",
                "</named-connection></named-connections>", self._relation(), "</connection>",
                "<aliases enabled='yes' />",
-               f"<column caption={q(self.filename)} datatype='table' name={q('[__tableau_internal_object_id__].[' + self.oid + ']')} role='measure' type='quantitative' />"]
+               f"<column caption={q(self.filename)} datatype='table' hidden='true' name={q('[__tableau_internal_object_id__].[' + self.oid + ']')} role='measure' type='quantitative' />"]
         out += [self._col(*c) for c in self.cols]
         out += [self._calc(*c) for c in self.calcs]
         for inst, col, der, typ in getattr(self, 'pal_insts', []):
@@ -357,7 +360,29 @@ def run(text, size=10, color="#191919", bold=False):
     return f"<run{b} fontcolor='{color}' fontname={q(FONT)} fontsize='{size}'>{escape(text)}</run>"
 
 
+KEEP_FOR_ACTIONS = {"brand", "month", "fuel", "region"}   # fields that click-to-filter actions match on
+
+
+def mark_used_fields(datasources, sheets):
+    """Hide fields no sheet uses (Tableau's Workbook Optimizer flags them otherwise)."""
+    for d in datasources:
+        used = set()
+        for s in sheets:
+            if s.ds is not d:
+                continue
+            insts = list(s.rows) + list(s.cols) + [s.color, s.label, s.size] + list(s.tooltip) + [f[0] for f in s.filters]
+            if s.sort:
+                insts += [s.sort[0], s.sort[1]]
+            used |= {i[1] for i in insts if i}
+            used |= set(s.param_filters)
+        for name, _cap, formula, _dt, _fmt in d.calcs:
+            if name in used:
+                used |= set(re.findall(r"\[([^\]]+)\]", formula))
+        d.used = used | KEEP_FOR_ACTIONS
+
+
 def workbook_multi(datasources, sheets, dashboards, params=(), size=(1200, 900), actions=()):
+    mark_used_fields(datasources, sheets)
     """dashboards: list of dict(name, title, subtitle, zones). zones items:
        ('kpi', big, caption, x, y, w, h) | ('sheet', name, x, y, w, h) |
        ('text', heading, [lines], x, y, w, h) | ('param', Param, x, y, w, h)"""
