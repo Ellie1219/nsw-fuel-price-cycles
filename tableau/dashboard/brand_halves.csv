@@ -1,41 +1,17 @@
-brand,half,premium,fuel,rank_corr
-Ampol Foodary,Dec-May,0.57,Diesel,0.9
-BP,Dec-May,1.32,Diesel,0.9
-Independent,Dec-May,-3.28,Diesel,0.9
-Metro Fuel,Dec-May,-3.72,Diesel,0.9
-Reddy Express,Dec-May,4.89,Diesel,0.9
-Shell,Dec-May,0.89,Diesel,0.9
-Speedway,Dec-May,-2.04,Diesel,0.9
-United,Dec-May,-0.66,Diesel,0.9
-Ampol Foodary,Jun-Nov,3.31,Diesel,0.9
-BP,Jun-Nov,4.36,Diesel,0.9
-Independent,Jun-Nov,-4.93,Diesel,0.9
-Metro Fuel,Jun-Nov,-4.46,Diesel,0.9
-Reddy Express,Jun-Nov,4.54,Diesel,0.9
-Shell,Jun-Nov,1.34,Diesel,0.9
-Speedway,Jun-Nov,-4.55,Diesel,0.9
-United,Jun-Nov,-1.71,Diesel,0.9
-7-Eleven,Dec-May,3.05,Petrol U91,0.92
-Ampol,Dec-May,-1.41,Petrol U91,0.92
-Ampol Foodary,Dec-May,2.81,Petrol U91,0.92
-BP,Dec-May,2.42,Petrol U91,0.92
-Budget,Dec-May,-3.01,Petrol U91,0.92
-EG Ampol,Dec-May,3.55,Petrol U91,0.92
-Independent,Dec-May,-5.44,Petrol U91,0.92
-Metro Fuel,Dec-May,-3.67,Petrol U91,0.92
-Reddy Express,Dec-May,2.54,Petrol U91,0.92
-Shell,Dec-May,0.24,Petrol U91,0.92
-Speedway,Dec-May,-5.25,Petrol U91,0.92
-United,Dec-May,-3.09,Petrol U91,0.92
-7-Eleven,Jun-Nov,2.23,Petrol U91,0.92
-Ampol,Jun-Nov,-0.45,Petrol U91,0.92
-Ampol Foodary,Jun-Nov,1.9,Petrol U91,0.92
-BP,Jun-Nov,2.93,Petrol U91,0.92
-Budget,Jun-Nov,-1.3,Petrol U91,0.92
-EG Ampol,Jun-Nov,2.11,Petrol U91,0.92
-Independent,Jun-Nov,-4.11,Petrol U91,0.92
-Metro Fuel,Jun-Nov,-3.14,Petrol U91,0.92
-Reddy Express,Jun-Nov,0.96,Petrol U91,0.92
-Shell,Jun-Nov,-0.02,Petrol U91,0.92
-Speedway,Jun-Nov,-3.53,Petrol U91,0.92
-United,Jun-Nov,-2.8,Petrol U91,0.92
+brand,half,premium,fuel
+Ampol Foodary,Dec–May,0.57,Diesel
+BP,Dec–May,1.32,Diesel
+Independent,Dec–May,-3.28,Diesel
+Metro Fuel,Dec–May,-3.72,Diesel
+Reddy Express,Dec–May,4.89,Diesel
+Shell,Dec–May,0.89,Diesel
+Speedway,Dec–May,-2.04,Diesel
+United,Dec–May,-0.66,Diesel
+Ampol Foodary,Jun–Nov,3.31,Diesel
+BP,Jun–Nov,4.36,Diesel
+Independent,Jun–Nov,-4.93,Diesel
+Metro Fuel,Jun–Nov,-4.46,Diesel
+Reddy Express,Jun–Nov,4.54,Diesel
+Shell,Jun–Nov,1.34,Diesel
+Speedway,Jun–Nov,-4.55,Diesel
+United,Jun–Nov,-1.71,Diesel

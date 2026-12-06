@@ -1,153 +1,153 @@
-date,region,fuel,avg_price,stations
-2025-12-15,Greater Sydney,Diesel,182.32,144
-2025-12-15,Greater Sydney,Petrol U91,203.16,729
-2025-12-16,Greater Sydney,Diesel,181.9,147
-2025-12-16,Greater Sydney,Petrol U91,202.31,731
-2025-12-17,Greater Sydney,Diesel,181.99,152
-2025-12-17,Greater Sydney,Petrol U91,200.86,732
-2025-12-18,Greater Sydney,Diesel,181.9,155
-2025-12-18,Greater Sydney,Petrol U91,198.61,732
-2025-12-19,Greater Sydney,Diesel,181.34,157
-2025-12-19,Greater Sydney,Petrol U91,195.69,733
-2025-12-20,Greater Sydney,Diesel,181.23,159
-2025-12-20,Greater Sydney,Petrol U91,193.26,734
-2025-12-21,Greater Sydney,Diesel,181.04,163
-2025-12-21,Greater Sydney,Petrol U91,191.88,734
-2025-12-22,Greater Sydney,Diesel,186.04,229
-2025-12-22,Greater Sydney,Petrol U91,188.93,734
-2025-12-23,Greater Sydney,Diesel,185.28,230
-2025-12-23,Greater Sydney,Petrol U91,186.37,734
-2025-12-24,Greater Sydney,Diesel,184.72,235
-2025-12-24,Greater Sydney,Petrol U91,183.91,732
-2025-12-25,Greater Sydney,Diesel,184.66,236
-2025-12-25,Greater Sydney,Petrol U91,182.43,730
-2025-12-26,Greater Sydney,Diesel,183.43,233
-2025-12-26,Greater Sydney,Petrol U91,181.39,730
-2025-12-27,Greater Sydney,Diesel,183.23,235
-2025-12-27,Greater Sydney,Petrol U91,179.48,730
-2025-12-28,Greater Sydney,Diesel,183.02,235
-2025-12-28,Greater Sydney,Petrol U91,178.34,731
-2025-12-29,Greater Sydney,Diesel,182.41,240
-2025-12-29,Greater Sydney,Petrol U91,175.79,731
-2025-12-30,Greater Sydney,Diesel,182.13,242
-2025-12-30,Greater Sydney,Petrol U91,173.78,730
-2025-12-31,Greater Sydney,Diesel,181.75,245
-2025-12-31,Greater Sydney,Petrol U91,171.92,731
-2026-01-01,Greater Sydney,Diesel,181.64,244
-2026-01-01,Greater Sydney,Petrol U91,170.81,731
-2026-01-02,Greater Sydney,Diesel,180.41,249
-2026-01-02,Greater Sydney,Petrol U91,169.11,735
-2026-01-03,Greater Sydney,Diesel,180.37,250
-2026-01-03,Greater Sydney,Petrol U91,167.93,734
-2026-01-04,Greater Sydney,Diesel,180.25,246
-2026-01-04,Greater Sydney,Petrol U91,166.59,732
-2026-01-05,Greater Sydney,Diesel,179.59,261
-2026-01-05,Greater Sydney,Petrol U91,165.2,740
-2026-01-06,Greater Sydney,Diesel,179.22,263
-2026-01-06,Greater Sydney,Petrol U91,164.33,744
-2026-01-07,Greater Sydney,Diesel,179.0,267
-2026-01-07,Greater Sydney,Petrol U91,162.77,748
-2026-01-08,Greater Sydney,Diesel,178.42,275
-2026-01-08,Greater Sydney,Petrol U91,161.6,748
-2026-01-09,Greater Sydney,Diesel,177.42,276
-2026-01-09,Greater Sydney,Petrol U91,161.12,748
-2026-01-10,Greater Sydney,Diesel,177.24,278
-2026-01-10,Greater Sydney,Petrol U91,160.58,748
-2026-01-11,Greater Sydney,Diesel,177.11,279
-2026-01-11,Greater Sydney,Petrol U91,160.2,748
-2026-01-12,Greater Sydney,Diesel,176.68,283
-2026-01-12,Greater Sydney,Petrol U91,161.54,748
-2026-01-13,Greater Sydney,Diesel,176.39,283
-2026-01-13,Greater Sydney,Petrol U91,163.01,748
-2026-01-14,Greater Sydney,Diesel,176.33,278
-2026-01-14,Greater Sydney,Petrol U91,164.84,747
-2026-01-15,Greater Sydney,Diesel,176.09,273
-2026-01-15,Greater Sydney,Petrol U91,167.42,748
-2026-01-16,Greater Sydney,Diesel,175.94,274
-2026-01-16,Greater Sydney,Petrol U91,169.89,749
-2026-01-17,Greater Sydney,Diesel,175.88,273
-2026-01-17,Greater Sydney,Petrol U91,170.61,749
-2026-01-18,Greater Sydney,Diesel,175.78,272
-2026-01-18,Greater Sydney,Petrol U91,172.87,748
-2026-01-19,Greater Sydney,Diesel,175.79,274
-2026-01-19,Greater Sydney,Petrol U91,175.29,748
-2026-01-20,Greater Sydney,Diesel,175.59,271
-2026-01-20,Greater Sydney,Petrol U91,177.22,746
-2026-01-21,Greater Sydney,Diesel,175.64,269
-2026-01-21,Greater Sydney,Petrol U91,180.92,744
-2026-01-22,Greater Sydney,Diesel,175.15,268
-2026-01-22,Greater Sydney,Petrol U91,183.59,743
-2026-01-23,Greater Sydney,Diesel,175.0,270
-2026-01-23,Greater Sydney,Petrol U91,185.36,742
-2026-01-24,Greater Sydney,Diesel,174.7,272
-2026-01-24,Greater Sydney,Petrol U91,186.02,742
-2026-01-25,Greater Sydney,Diesel,174.7,272
-2026-01-25,Greater Sydney,Petrol U91,186.61,742
-2026-01-26,Greater Sydney,Diesel,174.61,272
-2026-01-26,Greater Sydney,Petrol U91,187.97,742
-2026-01-27,Greater Sydney,Diesel,173.69,258
-2026-01-27,Greater Sydney,Petrol U91,187.76,741
-2026-01-28,Greater Sydney,Diesel,173.68,253
-2026-01-28,Greater Sydney,Petrol U91,185.47,741
-2026-01-29,Greater Sydney,Diesel,173.38,248
-2026-01-29,Greater Sydney,Petrol U91,183.47,741
-2026-01-30,Greater Sydney,Diesel,173.46,250
-2026-01-30,Greater Sydney,Petrol U91,180.41,738
-2026-01-31,Greater Sydney,Diesel,173.36,230
-2026-01-31,Greater Sydney,Petrol U91,179.66,738
-2026-02-01,Greater Sydney,Diesel,173.43,225
-2026-02-01,Greater Sydney,Petrol U91,178.9,737
-2026-02-02,Greater Sydney,Diesel,173.35,221
-2026-02-02,Greater Sydney,Petrol U91,176.41,738
-2026-02-03,Greater Sydney,Diesel,173.91,230
-2026-02-03,Greater Sydney,Petrol U91,174.61,736
-2026-02-04,Greater Sydney,Diesel,173.87,233
-2026-02-04,Greater Sydney,Petrol U91,171.6,737
-2026-02-05,Greater Sydney,Diesel,173.95,233
-2026-02-05,Greater Sydney,Petrol U91,167.67,733
-2026-02-06,Greater Sydney,Diesel,173.91,233
-2026-02-06,Greater Sydney,Petrol U91,165.6,733
-2026-02-07,Greater Sydney,Diesel,174.0,231
-2026-02-07,Greater Sydney,Petrol U91,164.0,731
-2026-02-08,Greater Sydney,Diesel,174.19,229
-2026-02-08,Greater Sydney,Petrol U91,163.02,728
-2026-02-09,Greater Sydney,Diesel,174.4,231
-2026-02-09,Greater Sydney,Petrol U91,161.02,727
-2026-02-10,Greater Sydney,Diesel,174.41,232
-2026-02-10,Greater Sydney,Petrol U91,159.45,726
-2026-02-11,Greater Sydney,Diesel,174.53,233
-2026-02-11,Greater Sydney,Petrol U91,159.2,726
-2026-02-12,Greater Sydney,Diesel,174.56,230
-2026-02-12,Greater Sydney,Petrol U91,159.72,726
-2026-02-13,Greater Sydney,Diesel,174.65,228
-2026-02-13,Greater Sydney,Petrol U91,160.1,729
-2026-02-14,Greater Sydney,Diesel,175.03,217
-2026-02-14,Greater Sydney,Petrol U91,159.94,726
-2026-02-15,Greater Sydney,Diesel,174.96,215
-2026-02-15,Greater Sydney,Petrol U91,159.68,725
-2026-02-16,Greater Sydney,Diesel,175.16,214
-2026-02-16,Greater Sydney,Petrol U91,160.23,726
-2026-02-17,Greater Sydney,Diesel,175.07,215
-2026-02-17,Greater Sydney,Petrol U91,160.26,723
-2026-02-18,Greater Sydney,Diesel,175.28,213
-2026-02-18,Greater Sydney,Petrol U91,162.05,720
-2026-02-19,Greater Sydney,Diesel,175.19,218
-2026-02-19,Greater Sydney,Petrol U91,164.36,719
-2026-02-20,Greater Sydney,Diesel,175.27,218
-2026-02-20,Greater Sydney,Petrol U91,166.22,718
-2026-02-21,Greater Sydney,Diesel,175.39,212
-2026-02-21,Greater Sydney,Petrol U91,167.18,716
-2026-02-22,Greater Sydney,Diesel,175.55,212
-2026-02-22,Greater Sydney,Petrol U91,168.57,713
-2026-02-23,Greater Sydney,Diesel,176.33,213
-2026-02-23,Greater Sydney,Petrol U91,172.55,714
-2026-02-24,Greater Sydney,Diesel,176.44,215
-2026-02-24,Greater Sydney,Petrol U91,175.61,714
-2026-02-25,Greater Sydney,Diesel,176.66,217
-2026-02-25,Greater Sydney,Petrol U91,179.43,718
-2026-02-26,Greater Sydney,Diesel,177.01,219
-2026-02-26,Greater Sydney,Petrol U91,183.75,718
-2026-02-27,Greater Sydney,Diesel,176.94,226
-2026-02-27,Greater Sydney,Petrol U91,189.2,719
-2026-02-28,Greater Sydney,Diesel,176.9,229
-2026-02-28,Greater Sydney,Petrol U91,191.24,721
+date,region,fuel,avg_price,stations,month
+2025-12-15,Greater Sydney,Diesel,182.32,144,2025-12-01
+2025-12-15,Greater Sydney,Petrol U91,203.16,729,2025-12-01
+2025-12-16,Greater Sydney,Diesel,181.9,147,2025-12-01
+2025-12-16,Greater Sydney,Petrol U91,202.31,731,2025-12-01
+2025-12-17,Greater Sydney,Diesel,181.99,152,2025-12-01
+2025-12-17,Greater Sydney,Petrol U91,200.86,732,2025-12-01
+2025-12-18,Greater Sydney,Diesel,181.9,155,2025-12-01
+2025-12-18,Greater Sydney,Petrol U91,198.61,732,2025-12-01
+2025-12-19,Greater Sydney,Diesel,181.34,157,2025-12-01
+2025-12-19,Greater Sydney,Petrol U91,195.69,733,2025-12-01
+2025-12-20,Greater Sydney,Diesel,181.23,159,2025-12-01
+2025-12-20,Greater Sydney,Petrol U91,193.26,734,2025-12-01
+2025-12-21,Greater Sydney,Diesel,181.04,163,2025-12-01
+2025-12-21,Greater Sydney,Petrol U91,191.88,734,2025-12-01
+2025-12-22,Greater Sydney,Diesel,186.04,229,2025-12-01
+2025-12-22,Greater Sydney,Petrol U91,188.93,734,2025-12-01
+2025-12-23,Greater Sydney,Diesel,185.28,230,2025-12-01
+2025-12-23,Greater Sydney,Petrol U91,186.37,734,2025-12-01
+2025-12-24,Greater Sydney,Diesel,184.72,235,2025-12-01
+2025-12-24,Greater Sydney,Petrol U91,183.91,732,2025-12-01
+2025-12-25,Greater Sydney,Diesel,184.66,236,2025-12-01
+2025-12-25,Greater Sydney,Petrol U91,182.43,730,2025-12-01
+2025-12-26,Greater Sydney,Diesel,183.43,233,2025-12-01
+2025-12-26,Greater Sydney,Petrol U91,181.39,730,2025-12-01
+2025-12-27,Greater Sydney,Diesel,183.23,235,2025-12-01
+2025-12-27,Greater Sydney,Petrol U91,179.48,730,2025-12-01
+2025-12-28,Greater Sydney,Diesel,183.02,235,2025-12-01
+2025-12-28,Greater Sydney,Petrol U91,178.34,731,2025-12-01
+2025-12-29,Greater Sydney,Diesel,182.41,240,2025-12-01
+2025-12-29,Greater Sydney,Petrol U91,175.79,731,2025-12-01
+2025-12-30,Greater Sydney,Diesel,182.13,242,2025-12-01
+2025-12-30,Greater Sydney,Petrol U91,173.78,730,2025-12-01
+2025-12-31,Greater Sydney,Diesel,181.75,245,2025-12-01
+2025-12-31,Greater Sydney,Petrol U91,171.92,731,2025-12-01
+2026-01-01,Greater Sydney,Diesel,181.64,244,2026-01-01
+2026-01-01,Greater Sydney,Petrol U91,170.81,731,2026-01-01
+2026-01-02,Greater Sydney,Diesel,180.41,249,2026-01-01
+2026-01-02,Greater Sydney,Petrol U91,169.11,735,2026-01-01
+2026-01-03,Greater Sydney,Diesel,180.37,250,2026-01-01
+2026-01-03,Greater Sydney,Petrol U91,167.93,734,2026-01-01
+2026-01-04,Greater Sydney,Diesel,180.25,246,2026-01-01
+2026-01-04,Greater Sydney,Petrol U91,166.59,732,2026-01-01
+2026-01-05,Greater Sydney,Diesel,179.59,261,2026-01-01
+2026-01-05,Greater Sydney,Petrol U91,165.2,740,2026-01-01
+2026-01-06,Greater Sydney,Diesel,179.22,263,2026-01-01
+2026-01-06,Greater Sydney,Petrol U91,164.33,744,2026-01-01
+2026-01-07,Greater Sydney,Diesel,179.0,267,2026-01-01
+2026-01-07,Greater Sydney,Petrol U91,162.77,748,2026-01-01
+2026-01-08,Greater Sydney,Diesel,178.42,275,2026-01-01
+2026-01-08,Greater Sydney,Petrol U91,161.6,748,2026-01-01
+2026-01-09,Greater Sydney,Diesel,177.42,276,2026-01-01
+2026-01-09,Greater Sydney,Petrol U91,161.12,748,2026-01-01
+2026-01-10,Greater Sydney,Diesel,177.24,278,2026-01-01
+2026-01-10,Greater Sydney,Petrol U91,160.58,748,2026-01-01
+2026-01-11,Greater Sydney,Diesel,177.11,279,2026-01-01
+2026-01-11,Greater Sydney,Petrol U91,160.2,748,2026-01-01
+2026-01-12,Greater Sydney,Diesel,176.68,283,2026-01-01
+2026-01-12,Greater Sydney,Petrol U91,161.54,748,2026-01-01
+2026-01-13,Greater Sydney,Diesel,176.39,283,2026-01-01
+2026-01-13,Greater Sydney,Petrol U91,163.01,748,2026-01-01
+2026-01-14,Greater Sydney,Diesel,176.33,278,2026-01-01
+2026-01-14,Greater Sydney,Petrol U91,164.84,747,2026-01-01
+2026-01-15,Greater Sydney,Diesel,176.09,273,2026-01-01
+2026-01-15,Greater Sydney,Petrol U91,167.42,748,2026-01-01
+2026-01-16,Greater Sydney,Diesel,175.94,274,2026-01-01
+2026-01-16,Greater Sydney,Petrol U91,169.89,749,2026-01-01
+2026-01-17,Greater Sydney,Diesel,175.88,273,2026-01-01
+2026-01-17,Greater Sydney,Petrol U91,170.61,749,2026-01-01
+2026-01-18,Greater Sydney,Diesel,175.78,272,2026-01-01
+2026-01-18,Greater Sydney,Petrol U91,172.87,748,2026-01-01
+2026-01-19,Greater Sydney,Diesel,175.79,274,2026-01-01
+2026-01-19,Greater Sydney,Petrol U91,175.29,748,2026-01-01
+2026-01-20,Greater Sydney,Diesel,175.59,271,2026-01-01
+2026-01-20,Greater Sydney,Petrol U91,177.22,746,2026-01-01
+2026-01-21,Greater Sydney,Diesel,175.64,269,2026-01-01
+2026-01-21,Greater Sydney,Petrol U91,180.92,744,2026-01-01
+2026-01-22,Greater Sydney,Diesel,175.15,268,2026-01-01
+2026-01-22,Greater Sydney,Petrol U91,183.59,743,2026-01-01
+2026-01-23,Greater Sydney,Diesel,175.0,270,2026-01-01
+2026-01-23,Greater Sydney,Petrol U91,185.36,742,2026-01-01
+2026-01-24,Greater Sydney,Diesel,174.7,272,2026-01-01
+2026-01-24,Greater Sydney,Petrol U91,186.02,742,2026-01-01
+2026-01-25,Greater Sydney,Diesel,174.7,272,2026-01-01
+2026-01-25,Greater Sydney,Petrol U91,186.61,742,2026-01-01
+2026-01-26,Greater Sydney,Diesel,174.61,272,2026-01-01
+2026-01-26,Greater Sydney,Petrol U91,187.97,742,2026-01-01
+2026-01-27,Greater Sydney,Diesel,173.69,258,2026-01-01
+2026-01-27,Greater Sydney,Petrol U91,187.76,741,2026-01-01
+2026-01-28,Greater Sydney,Diesel,173.68,253,2026-01-01
+2026-01-28,Greater Sydney,Petrol U91,185.47,741,2026-01-01
+2026-01-29,Greater Sydney,Diesel,173.38,248,2026-01-01
+2026-01-29,Greater Sydney,Petrol U91,183.47,741,2026-01-01
+2026-01-30,Greater Sydney,Diesel,173.46,250,2026-01-01
+2026-01-30,Greater Sydney,Petrol U91,180.41,738,2026-01-01
+2026-01-31,Greater Sydney,Diesel,173.36,230,2026-01-01
+2026-01-31,Greater Sydney,Petrol U91,179.66,738,2026-01-01
+2026-02-01,Greater Sydney,Diesel,173.43,225,2026-02-01
+2026-02-01,Greater Sydney,Petrol U91,178.9,737,2026-02-01
+2026-02-02,Greater Sydney,Diesel,173.35,221,2026-02-01
+2026-02-02,Greater Sydney,Petrol U91,176.41,738,2026-02-01
+2026-02-03,Greater Sydney,Diesel,173.91,230,2026-02-01
+2026-02-03,Greater Sydney,Petrol U91,174.61,736,2026-02-01
+2026-02-04,Greater Sydney,Diesel,173.87,233,2026-02-01
+2026-02-04,Greater Sydney,Petrol U91,171.6,737,2026-02-01
+2026-02-05,Greater Sydney,Diesel,173.95,233,2026-02-01
+2026-02-05,Greater Sydney,Petrol U91,167.67,733,2026-02-01
+2026-02-06,Greater Sydney,Diesel,173.91,233,2026-02-01
+2026-02-06,Greater Sydney,Petrol U91,165.6,733,2026-02-01
+2026-02-07,Greater Sydney,Diesel,174.0,231,2026-02-01
+2026-02-07,Greater Sydney,Petrol U91,164.0,731,2026-02-01
+2026-02-08,Greater Sydney,Diesel,174.19,229,2026-02-01
+2026-02-08,Greater Sydney,Petrol U91,163.02,728,2026-02-01
+2026-02-09,Greater Sydney,Diesel,174.4,231,2026-02-01
+2026-02-09,Greater Sydney,Petrol U91,161.02,727,2026-02-01
+2026-02-10,Greater Sydney,Diesel,174.41,232,2026-02-01
+2026-02-10,Greater Sydney,Petrol U91,159.45,726,2026-02-01
+2026-02-11,Greater Sydney,Diesel,174.53,233,2026-02-01
+2026-02-11,Greater Sydney,Petrol U91,159.2,726,2026-02-01
+2026-02-12,Greater Sydney,Diesel,174.56,230,2026-02-01
+2026-02-12,Greater Sydney,Petrol U91,159.72,726,2026-02-01
+2026-02-13,Greater Sydney,Diesel,174.65,228,2026-02-01
+2026-02-13,Greater Sydney,Petrol U91,160.1,729,2026-02-01
+2026-02-14,Greater Sydney,Diesel,175.03,217,2026-02-01
+2026-02-14,Greater Sydney,Petrol U91,159.94,726,2026-02-01
+2026-02-15,Greater Sydney,Diesel,174.96,215,2026-02-01
+2026-02-15,Greater Sydney,Petrol U91,159.68,725,2026-02-01
+2026-02-16,Greater Sydney,Diesel,175.16,214,2026-02-01
+2026-02-16,Greater Sydney,Petrol U91,160.23,726,2026-02-01
+2026-02-17,Greater Sydney,Diesel,175.07,215,2026-02-01
+2026-02-17,Greater Sydney,Petrol U91,160.26,723,2026-02-01
+2026-02-18,Greater Sydney,Diesel,175.28,213,2026-02-01
+2026-02-18,Greater Sydney,Petrol U91,162.05,720,2026-02-01
+2026-02-19,Greater Sydney,Diesel,175.19,218,2026-02-01
+2026-02-19,Greater Sydney,Petrol U91,164.36,719,2026-02-01
+2026-02-20,Greater Sydney,Diesel,175.27,218,2026-02-01
+2026-02-20,Greater Sydney,Petrol U91,166.22,718,2026-02-01
+2026-02-21,Greater Sydney,Diesel,175.39,212,2026-02-01
+2026-02-21,Greater Sydney,Petrol U91,167.18,716,2026-02-01
+2026-02-22,Greater Sydney,Diesel,175.55,212,2026-02-01
+2026-02-22,Greater Sydney,Petrol U91,168.57,713,2026-02-01
+2026-02-23,Greater Sydney,Diesel,176.33,213,2026-02-01
+2026-02-23,Greater Sydney,Petrol U91,172.55,714,2026-02-01
+2026-02-24,Greater Sydney,Diesel,176.44,215,2026-02-01
+2026-02-24,Greater Sydney,Petrol U91,175.61,714,2026-02-01
+2026-02-25,Greater Sydney,Diesel,176.66,217,2026-02-01
+2026-02-25,Greater Sydney,Petrol U91,179.43,718,2026-02-01
+2026-02-26,Greater Sydney,Diesel,177.01,219,2026-02-01
+2026-02-26,Greater Sydney,Petrol U91,183.75,718,2026-02-01
+2026-02-27,Greater Sydney,Diesel,176.94,226,2026-02-01
+2026-02-27,Greater Sydney,Petrol U91,189.2,719,2026-02-01
+2026-02-28,Greater Sydney,Diesel,176.9,229,2026-02-01
+2026-02-28,Greater Sydney,Petrol U91,191.24,721,2026-02-01

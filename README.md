@@ -31,6 +31,14 @@ A four-page Tableau dashboard for regular monitoring:
 
 Extracts are in `tableau/dashboard/`.
 
+### Monthly refresh
+
+The dashboard always covers the latest 12 months, and every headline number and date label is calculated from the data. To update it when NSW publishes a new month:
+
+1. Put the new FuelCheck file (xlsx or csv) in the raw-data folder with the earlier months.
+2. Run `python src/refresh_dashboard.py --raw <raw-data folder> --out <dashboard folder>`. This reloads the files, rebuilds the daily panel, recalculates every table and headline number (`src/dashboard_data.py`), and writes the Tableau workbook and extracts (`dashboard/build_fuel.py`).
+3. Open `fleet_fuel_dashboard.twb` in Tableau Public and republish.
+
 ## What the data shows
 
 **1. Brand choice is the biggest controllable saving.**
@@ -44,7 +52,7 @@ Brand order barely changed between the first and second half of the year (rank c
 *So what:* operations can publish a preferred-station list per depot once a month. Drivers do not need to check prices before every fill.
 
 **3. Asking drivers to time fill-ups does not pay.**
-Sydney petrol showed the classic price cycle from December to February (swings of about 28c). Diesel did not. Over the same weeks the Sydney diesel average stayed within a 13c range (petrol: 44c), and only 0.4% of diesel station-days had an overnight rise of 5c or more, against 2.6% for U91. In March every region and every fuel jumped together, and for the rest of the year prices moved mainly with the wider market. Even with perfect hindsight, the best day in a week was at most 4c below that week's average. A realistic rule that fills early when prices are near their 3-week low paid 1.0c/L *more* than filling every 7 days. That held for both fuels and all nine settings tested. No weekday was reliably cheaper.
+Sydney petrol showed the classic price cycle from December to February (swings of about 28c). Diesel did not. Over the same weeks the Sydney diesel average stayed within a 13c range (petrol: 44c). Across the calm months (those when the diesel average moved less than 10c), only 0.5% of diesel station-days had an overnight rise of 5c or more, against 2.4% for U91. In March every region and every fuel jumped together, and for the rest of the year prices moved mainly with the wider market. Even with perfect hindsight, the best day in a week was at most 4c below that week's average. A realistic rule that fills early when prices are near their 3-week low paid 1.0c/L *more* than filling every 7 days. That held for both fuels and all nine settings tested. No weekday was reliably cheaper.
 *So what:* timing rules cost driver time and add complexity without saving money.
 
 ![Price path](images/price_path.png)
@@ -102,7 +110,10 @@ FuelCheck monthly files (xlsx/csv) ──► src/load_fuelcheck.py ──► pri
 | `notebooks/04_regional_pass_through.ipynb` | Regional vs Sydney gap in rising and falling markets |
 | `sql/brand_premium.sql`, `sql/regional_gap.sql` | The core comparisons in DuckDB SQL, runnable on the parquet panel |
 | `src/` | Loading, daily panel and analysis functions |
-| `tableau/dashboard/` | Extracts behind the Tableau dashboard (`src/export_dashboard.py`, `src/export_policy_data.py`) |
+| `src/dashboard_data.py` | Every dashboard table and headline number, for the latest 12 months |
+| `src/refresh_dashboard.py` | One-command monthly refresh: raw files to finished Tableau workbook |
+| `dashboard/` | Builds the Tableau workbook and .hyper extracts from the dashboard tables |
+| `tableau/dashboard/` | Latest dashboard tables and headline numbers (`kpis.json`) |
 | `scripts/make_charts.py` | Rebuilds the charts in `images/` (matplotlib) |
 
 ## Run it
@@ -110,11 +121,8 @@ FuelCheck monthly files (xlsx/csv) ──► src/load_fuelcheck.py ──► pri
 ```bash
 pip install -r requirements.txt
 # put the FuelCheck monthly price-history files in data/raw/
-python src/load_fuelcheck.py data/raw/*
-python src/daily_panel.py
-python scripts/make_charts.py
-python src/export_dashboard.py tableau/dashboard
-python src/export_policy_data.py tableau/dashboard
+python src/refresh_dashboard.py --raw data/raw --out tableau/dashboard   # load, daily panel, dashboard
+python scripts/make_charts.py                                             # README charts
 ```
 
 Data: [NSW FuelCheck price history](https://data.nsw.gov.au/data/dataset/fuel-check), NSW Government. Raw files are not stored in this repository.

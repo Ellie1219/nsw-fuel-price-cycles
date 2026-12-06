@@ -16,7 +16,8 @@ OUT = Path("data/processed/daily_prices.parquet")
 STATIONS = Path("data/processed/stations.csv")
 FUELS = ["E10", "U91", "P95", "P98", "DL", "PDL"]
 MAX_STALE_DAYS = 21
-WARMUP_END = "2025-12-15"   # stations that never changed price in early Dec have no known price yet
+WARMUP_DAYS = 14   # stations that have not changed price yet in the first two weeks have no known price
+KEEP_MONTHS = 12   # the dashboard always shows the latest 12 months
 
 MAJORS = {"7-Eleven", "BP", "Ampol", "Ampol Foodary", "EG Ampol", "Shell",
           "Reddy Express", "Coles Express", "Caltex", "Mobil", "Ampol Breeze"}
@@ -70,7 +71,9 @@ def build():
         frame["station_id"], frame["fuel"] = sid, fuel
         out.append(frame.dropna(subset=["price"]))
     panel = pd.concat(out, ignore_index=True)
-    panel = panel[panel.date >= WARMUP_END]
+    warmup_end = ev.date.min() + pd.Timedelta(days=WARMUP_DAYS)
+    window_start = ev.date.max().to_period("M").to_timestamp() - pd.DateOffset(months=KEEP_MONTHS - 1)
+    panel = panel[panel.date >= max(warmup_end, window_start)]
     panel = panel.merge(st[["station_id", "brand", "brand_group", "region",
                             "postcode", "suburb"]], on="station_id")
     panel.to_parquet(OUT, index=False)

@@ -1,6 +1,6 @@
 policy,order,cpl_metro,cpl_regional,apply_major,apply_fill,verdict
-Use discount brands instead of majors,1,6.09,1.39,1,0,Saves money
-Use last month's cheapest stations,2,4.66,0.0,0,0,Overlaps with brand saving
-Fill up in Sydney before regional trips,3,0.0,6.15,0,1,Saves money
+Use discount brands instead of majors,1,6.1,1.39,1,0,Saves money
+Use last month's cheapest stations,2,4.7,0.0,0,0,Overlaps with brand saving
+Fill up in Sydney before regional trips,3,0.0,6.1,0,1,Saves money
 Fill on the cheapest weekday,4,0.29,0.0,0,0,Small
 Wait for a 3-week price low,5,-1.02,0.0,0,0,Costs money

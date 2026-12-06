@@ -1,25 +1,25 @@
 month,fuel,pct_hike,month_label,m_order,calm
-2025-12-01,Diesel,0.16,Dec 2025,1,Calm (before March spike)
-2025-12-01,Petrol U91,0.69,Dec 2025,1,Calm (before March spike)
-2026-01-01,Diesel,0.38,Jan 2026,2,Calm (before March spike)
-2026-01-01,Petrol U91,3.82,Jan 2026,2,Calm (before March spike)
-2026-02-01,Diesel,0.65,Feb 2026,3,Calm (before March spike)
-2026-02-01,Petrol U91,3.25,Feb 2026,3,Calm (before March spike)
-2026-03-01,Diesel,37.81,Mar 2026,4,After
-2026-03-01,Petrol U91,18.96,Mar 2026,4,After
-2026-04-01,Diesel,0.39,Apr 2026,5,After
-2026-04-01,Petrol U91,0.35,Apr 2026,5,After
-2026-05-01,Diesel,0.43,May 2026,6,After
-2026-05-01,Petrol U91,4.14,May 2026,6,After
-2026-06-01,Diesel,1.0,Jun 2026,7,After
-2026-06-01,Petrol U91,0.71,Jun 2026,7,After
-2026-07-01,Diesel,19.9,Jul 2026,8,After
-2026-07-01,Petrol U91,9.81,Jul 2026,8,After
-2026-08-01,Diesel,4.99,Aug 2026,9,After
-2026-08-01,Petrol U91,5.4,Aug 2026,9,After
-2026-09-01,Diesel,10.77,Sep 2026,10,After
-2026-09-01,Petrol U91,10.65,Sep 2026,10,After
-2026-10-01,Diesel,0.92,Oct 2026,11,After
-2026-10-01,Petrol U91,1.99,Oct 2026,11,After
-2026-11-01,Diesel,0.5,Nov 2026,12,After
-2026-11-01,Petrol U91,0.29,Nov 2026,12,After
+2025-12-01,Diesel,0.16,Dec 2025,1,Calm month
+2025-12-01,Petrol U91,0.69,Dec 2025,1,Calm month
+2026-01-01,Diesel,0.38,Jan 2026,2,Calm month
+2026-01-01,Petrol U91,3.82,Jan 2026,2,Calm month
+2026-02-01,Diesel,0.65,Feb 2026,3,Calm month
+2026-02-01,Petrol U91,3.25,Feb 2026,3,Calm month
+2026-03-01,Diesel,37.81,Mar 2026,4,Market move
+2026-03-01,Petrol U91,18.96,Mar 2026,4,Market move
+2026-04-01,Diesel,0.39,Apr 2026,5,Market move
+2026-04-01,Petrol U91,0.35,Apr 2026,5,Market move
+2026-05-01,Diesel,0.43,May 2026,6,Market move
+2026-05-01,Petrol U91,4.14,May 2026,6,Market move
+2026-06-01,Diesel,1.0,Jun 2026,7,Market move
+2026-06-01,Petrol U91,0.71,Jun 2026,7,Market move
+2026-07-01,Diesel,19.9,Jul 2026,8,Market move
+2026-07-01,Petrol U91,9.81,Jul 2026,8,Market move
+2026-08-01,Diesel,4.99,Aug 2026,9,Market move
+2026-08-01,Petrol U91,5.4,Aug 2026,9,Market move
+2026-09-01,Diesel,10.77,Sep 2026,10,Market move
+2026-09-01,Petrol U91,10.65,Sep 2026,10,Market move
+2026-10-01,Diesel,0.92,Oct 2026,11,Calm month
+2026-10-01,Petrol U91,1.99,Oct 2026,11,Calm month
+2026-11-01,Diesel,0.5,Nov 2026,12,Market move
+2026-11-01,Petrol U91,0.29,Nov 2026,12,Market move

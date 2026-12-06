@@ -3,3 +3,5 @@ data/processed/
 .DS_Store
 __pycache__/
 .ipynb_checkpoints/
+hyperd*.log
+*.hyper
