@@ -142,7 +142,7 @@ B0 = FB + FH
 TH = 40000   # tile row height on Overview
 dashboards = [
     dict(name="Overview", header_h=HB, title="Fleet diesel monitor",
-         subtitle=f"NSW FuelCheck posted pump prices (not volume-weighted), {K['period']} · fleet volume and shares are adjustable assumptions",
+         subtitle=f"NSW FuelCheck posted pump prices (not volume-weighted), {K['period']}, refreshed monthly · fleet volume and shares are adjustable assumptions",
          zones=[("param", PL, 0, HB, 25000, 8000), ("param", PM, 25000, HB, 25000, 8000),
                 ("param", PG, 50000, HB, 25000, 8000), ("param", PFL, 75000, HB, 25000, 8000),
                 ("sheet", "Overview: price", 0, 20500, 58000, 36500),
